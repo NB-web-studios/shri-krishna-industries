@@ -83,7 +83,7 @@ export default function PackagingPage() {
               </h2>
               <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                 <p>
-                  At Shri Krishna Industries, packaging is not just an afterthought—it's a critical component of our quality promise. We utilize state-of-the-art automated packaging lines that minimize human contact.
+                  At Shri Krishna Industries, packaging is not just an afterthought—it&apos;s a critical component of our quality promise. We utilize state-of-the-art automated packaging lines that minimize human contact.
                 </p>
                 <p>
                   Our Besan bags are designed for heavy-duty industrial handling while our retail Namkeen packs feature high-gloss, high-barrier finishes that pop on the shelf and protect on the inside.
